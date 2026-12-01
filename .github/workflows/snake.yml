@@ -15,13 +15,6 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate snake animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: cjsonnnnn
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-
       # The stats cards are drawn here and served from this repo, so no outside card server can
       # take them down. A failed fetch stops the run and yesterday's images stay.
       - name: Generate stats card
@@ -41,6 +34,14 @@ jobs:
           path: dist/top-languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
+
+      # runs after the cards: it creates dist/ as another user, which they could not then write to
+      - name: Generate snake animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: cjsonnnnn
+          outputs: |
+            dist/github-contribution-grid-snake.svg
 
       - name: Push output to the "output" branch
         uses: crazy-max/ghaction-github-pages@v4

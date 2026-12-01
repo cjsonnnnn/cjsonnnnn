@@ -5,8 +5,8 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cjsonnnnn/cjsonnnnn/output/github-stats.svg" alt="GitHub stats" width="442">
-  <img src="https://raw.githubusercontent.com/cjsonnnnn/cjsonnnnn/output/top-languages.svg" alt="Top languages" width="335">
+  <img src="https://raw.githubusercontent.com/cjsonnnnn/cjsonnnnn/output/github-stats.svg" alt="GitHub stats" width="374">
+  <img src="https://raw.githubusercontent.com/cjsonnnnn/cjsonnnnn/output/top-languages.svg" alt="Top languages" width="240">
 </p>
 
 <br>

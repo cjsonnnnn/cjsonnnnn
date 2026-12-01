@@ -15,11 +15,11 @@ content; the two diverged on purpose 2026-09-01 (see `legacy`'s
 decisions log).
 
 ## Tools & services
-- GitHub stats/language widgets via a third-party mirror
-  (`github-readme-stats-eight-theta.vercel.app`) — the official host is
-  down (`DEPLOYMENT_PAUSED`); this is a known fragility, see `legacy`'s
-  Open items
-- Contribution snake workflow (`gh workflow run`) — light theme, matches page palette
+- Stats and top-languages cards: drawn daily by the workflow (official
+  GitHub Readme Stats action, pinned to a commit) and served from the
+  `output` branch; outside card servers were dropped after two were switched off
+- Streak card: still an outside server (`github-readme-streak-stats.herokuapp.com`)
+- Profile images workflow (`gh workflow run snake.yml`): snake and cards — light theme, matches page palette
 - Banner: hand-authored SVG (Dudu character, Gemini 3-drawn) with SMIL animation — never CSS transforms, see `legacy`'s decisions log for why
 
 ## Key files

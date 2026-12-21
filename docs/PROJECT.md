@@ -4,7 +4,7 @@
 - Origin: `git@github.com:cjsonnnnn/cjsonnnnn.git` (public — this repo's
   README is what GitHub actually renders on the profile page)
 - Decision history for this repo lives in a *different* repo:
-  `cjsonnnnn/legacy`'s `docs/decisions.md` — this repo has no decisions
+  `cjsonnnnn/legacy`'s `docs/DECISION.md` — this repo has no decisions
   log of its own
 
 ## What this is
@@ -24,4 +24,4 @@ decisions log).
 
 ## Key files
 - `README.md` — the entire rendered profile
-- (No `docs/decisions.md` here — see `cjsonnnnn/legacy` for this repo's decision history)
+- (No `docs/DECISION.md` here — see `cjsonnnnn/legacy` for this repo's decision history)

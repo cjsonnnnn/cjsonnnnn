@@ -1,0 +1,3 @@
+
+docs/raws/** filter=git-crypt diff=git-crypt
+docs/raws/README.md !filter !diff
